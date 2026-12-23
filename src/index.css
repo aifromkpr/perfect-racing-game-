@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Oxanium", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100vw;
+    height: 100dvh;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    touch-action: none;
+    overscroll-behavior: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+    -webkit-tap-highlight-color: transparent;
+    background-color: #090b10;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@keyframes speedline-streak {
+  0% {
+    opacity: 0.25;
+    transform: translateX(0) scaleX(0.85);
+  }
+  50% {
+    opacity: 0.78;
+    transform: translateX(18px) scaleX(1.15);
+  }
+  100% {
+    opacity: 0.2;
+    transform: translateX(42px) scaleX(0.9);
+  }
+}
+
+.nitro-speed-ray {
+  animation: speedline-streak 0.19s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nitro-speed-ray {
+    animation: none;
+    opacity: 0.35;
+  }
+}

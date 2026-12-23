@@ -1,0 +1,6 @@
+{
+  "name": "Apex Straight",
+  "description": "High-speed 3D highway racing game built with Three.js featuring a GT sports car, arcade physics, dynamic chase camera, nitro boost, and optional custom GLB car and road loading.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
